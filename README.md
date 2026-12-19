@@ -8,7 +8,7 @@ This is a simple web application built using Python and Flask that provides an o
 - Detailed course page with in-depth information.
 - Responsive design with CSS styling.
 
-## Project Structure
+## Project Structure and design
 
 ```
 course-explainer-app
